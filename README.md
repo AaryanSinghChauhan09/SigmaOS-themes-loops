@@ -1,6 +1,6 @@
 # SigmaOS themes-loops
 
-> Forked from AaryanSinghChauhan09/SigmaOS-themes-loops (MIT). See `SIGMAOS_FORK.md`.
+> SigmaOS component`SIGMAOS_FORK.md`.
 
 The live background loops for the built-in SigmaOS themes: a quiet version of a theme's still that keeps moving, which OWE plays in the still's place while animations are on. They ship as the `sigmaos-themes-loops` package, which installs `<theme>/<name>.mp4` here to `/usr/share/sigmaos/themes/<theme>/backgrounds/loops/<name>.mp4`.
 
