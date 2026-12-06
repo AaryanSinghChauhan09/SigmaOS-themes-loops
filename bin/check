@@ -1,12 +1,12 @@
 #!/bin/bash
 # Each loop must play in place of exactly one still of the same name in its
 # theme, in the format docs/theming.md asks for.
-# Usage: bin/check <omarchy checkout>
+# Usage: bin/check <sigmaos-userland checkout>
 
 set -euo pipefail
 shopt -s nullglob
 
-omarchy=$(realpath "${1:?usage: bin/check <omarchy checkout>}")
+userland=$(realpath "${1:?usage: bin/check <sigmaos-userland checkout>}")
 cd "$(dirname "$0")/.."
 command -v ffprobe >/dev/null || { echo "bin/check needs ffprobe, from ffmpeg" >&2; exit 1; }
 
@@ -23,9 +23,9 @@ for loop in */*.mp4; do
   stem=${stem%.mp4}
   problems=()
 
-  # Any case of image extension, as omarchy itself accepts.
+  # Any case of image extension, as SigmaOS itself accepts.
   stills=()
-  for still in "$omarchy/themes/$theme/backgrounds/$stem".*; do
+  for still in "$userland/themes/$theme/backgrounds/$stem".*; do
     case ${still,,} in
       *.jpg | *.jpeg | *.png | *.bmp | *.webp) stills+=("$still") ;;
     esac

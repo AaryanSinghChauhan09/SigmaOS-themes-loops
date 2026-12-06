@@ -4,7 +4,7 @@ on:
   push:
     branches: [master]
   pull_request:
-  # A still renamed or removed in omarchy leaves its loop behind without a push here.
+  # A still renamed or removed in SigmaOS-userland leaves its loop behind without a push here.
   schedule:
     - cron: "17 6 * * 1"
 
@@ -15,9 +15,9 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          repository: omacom/omarchy
-          ref: quattro
-          path: omarchy
+          repository: AaryanSinghChauhan09/SigmaOS-userland
+          ref: main
+          path: sigmaos-userland
           sparse-checkout: themes
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: bin/check omarchy
+      - run: bin/check sigmaos-userland
