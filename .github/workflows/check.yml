@@ -2,7 +2,7 @@ name: Check
 
 on:
   push:
-    branches: [master]
+    branches: [master, main]
   pull_request:
   # A still renamed or removed in SigmaOS-userland leaves its loop behind without a push here.
   schedule:
