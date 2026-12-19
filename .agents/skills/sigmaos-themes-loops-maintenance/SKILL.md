@@ -1,6 +1,6 @@
 ---
 name: sigmaos-themes-loops-maintenance
-description: Maintain SigmaOS-themes-loops (sigmaos): Maintain SigmaOS-themes-loops implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-themes-loops (sigmaos): Maintain SigmaOS-themes-loops implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-themes-loops Maintenance & Parity Skill
