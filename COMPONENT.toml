@@ -1,5 +1,6 @@
 [component]
 name = "themes-loops"
+description = "Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package"
 id = "sigmaos-themes-loops"
 kind = "component"
 license = "GPL-3.0-or-later"
