@@ -1,6 +1,6 @@
 # SigmaOS-themes-loops
 
-SigmaOS -themes-loops component.
+Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package.
 
 ## Overview
 
