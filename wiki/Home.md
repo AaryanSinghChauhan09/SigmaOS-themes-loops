@@ -4,7 +4,7 @@ Animated background loops for the built-in SigmaOS themes, shipped as the sigmao
 
 ## Overview
 
-`SigmaOS-themes-loops` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-themes-loops` — Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
