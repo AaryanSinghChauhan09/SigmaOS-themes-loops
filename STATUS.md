@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -themes-loops component
+- **Description:** Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `themes-loops` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
