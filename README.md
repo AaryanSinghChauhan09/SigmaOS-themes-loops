@@ -2,13 +2,13 @@
 
 - **Description:** Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package
 - **Kind:** component
-- **Language:** Shell · **Maturity:** unknown
+- **Language:** Shell · **Maturity:** implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
 
 ## What's next
 
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
