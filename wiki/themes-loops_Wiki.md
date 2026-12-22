@@ -6,7 +6,7 @@ Animated background loops for the built-in SigmaOS themes, shipped as the sigmao
 
 SigmaOS-themes-loops is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-themes-loops`
 
 **Depends on:** (none)
 
