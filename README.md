@@ -2,7 +2,7 @@
 
 - **Description:** Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package
 - **Kind:** component
-- **Language:** Shell · **Maturity:** implemented
+- **Language:** Shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
 - **Provides:** `sigmaos-themes-loops`
